@@ -1,4 +1,4 @@
 ### NavBar
-[Home](Home)
-  [ToDo](todo)
-  [Erledigt](erledigt)
++ [Home](Home)
+ + [ToDo](todo)
+ + [Erledigt](erledigt)
